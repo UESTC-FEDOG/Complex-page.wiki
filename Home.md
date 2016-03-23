@@ -1,5 +1,6 @@
 组件:日历和排行榜
 要求的HTML如下
+```html
 	<section class="car">
 		<div class="calendar">
 			<h3>日历</h3>
@@ -133,3 +134,4 @@
 			</table>
 		</div>
 	</section>
+```
